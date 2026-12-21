@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.csv
+!examples/source.csv
+!examples/salesforce.csv
+!examples/attempts.csv
+*.json
+.env*
+.DS_Store
